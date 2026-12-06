@@ -1,0 +1,39 @@
+{
+  "params": {
+    "search_id": "f54816d3-560c-467b-a320-a1c6f4ac7e80",
+    "alternative_ids[]": [
+      "c581b7f5-0d49-4cb6-bd57-3595060483fc"
+    ]
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "search_id": "f54816d3-560c-467b-a320-a1c6f4ac7e80",
+      "currency": "GBP",
+      "alternatives": [
+        {
+          "alternative_id": "c581b7f5-0d49-4cb6-bd57-3595060483fc",
+          "options": [
+            {
+              "type": "plusbus",
+              "fares": [
+                "…"
+              ]
+            },
+            {
+              "type": "travelcard",
+              "fares": [
+                "…",
+                "…",
+                "…"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "journeys_local_transport"
+    }
+  }
+}

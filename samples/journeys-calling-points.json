@@ -1,0 +1,95 @@
+{
+  "params": {
+    "timetable_id": "W34038",
+    "carrier": "urn:trainline:atoc:carrier:VT",
+    "departure_time": "2026-11-03T09:13:00+00:00",
+    "origin": "urn:trainline:atoc:loc:EUS1444",
+    "destination": "urn:trainline:atoc:loc:MAN2968"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "carrier": {
+        "code": "urn:trainline:atoc:carrier:VT",
+        "name": "Avanti West Coast"
+      },
+      "timetable_id": "W34038",
+      "service_date": "2026-11-03",
+      "transport_mode": "Train",
+      "cancelled": false,
+      "has_live_status": true,
+      "calling_points": [
+        {
+          "index": 0,
+          "station": {
+            "name": "London Euston",
+            "short_code": "EUS",
+            "code": "urn:trainline:atoc:loc:EUS1444"
+          },
+          "type": "ORIGIN",
+          "departure": {
+            "scheduled_time": "2026-11-03T09:13:00+00:00",
+            "live": {
+              "status": "ONTIME",
+              "time_type": "ACTUAL",
+              "time": "2026-11-03T09:12:00+00:00"
+            }
+          }
+        },
+        {
+          "index": 1,
+          "station": {
+            "name": "Nuneaton",
+            "short_code": "NUN",
+            "code": "urn:trainline:atoc:loc:NUN1077"
+          },
+          "type": "NORMAL",
+          "arrival": {
+            "scheduled_time": "2026-11-03T10:09:00+00:00",
+            "live": {
+              "status": "ONTIME",
+              "time_type": "ACTUAL",
+              "time": "2026-11-03T10:09:00+00:00"
+            }
+          },
+          "departure": {
+            "scheduled_time": "2026-11-03T10:10:00+00:00",
+            "live": {
+              "status": "LATE",
+              "time_type": "ACTUAL",
+              "time": "2026-11-03T10:11:00+00:00"
+            }
+          }
+        },
+        {
+          "index": 2,
+          "station": {
+            "name": "Stoke-on-Trent",
+            "short_code": "SOT",
+            "code": "urn:trainline:atoc:loc:SOT1314"
+          },
+          "type": "NORMAL",
+          "arrival": {
+            "scheduled_time": "2026-11-03T10:43:00+00:00",
+            "live": {
+              "status": "ONTIME",
+              "time_type": "ACTUAL",
+              "time": "2026-11-03T10:41:00+00:00"
+            }
+          },
+          "departure": {
+            "scheduled_time": "2026-11-03T10:44:00+00:00",
+            "live": {
+              "status": "ONTIME",
+              "time_type": "ACTUAL",
+              "time": "2026-11-03T10:44:00+00:00"
+            }
+          }
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "journeys_calling_points"
+    }
+  }
+}

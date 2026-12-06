@@ -1,0 +1,54 @@
+{
+  "params": {
+    "origin": "urn:trainline:generic:loc:182gb",
+    "destination": "urn:trainline:generic:loc:115gb",
+    "date_from": "2026-12-14",
+    "date_to": "2026-12-16",
+    "return_from": "2026-12-17",
+    "return_to": "2026-12-19"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "origin": "urn:trainline:generic:loc:182gb",
+      "destination": "urn:trainline:generic:loc:115gb",
+      "date_from": "2026-12-14",
+      "date_to": "2026-12-16",
+      "currency": "GBP",
+      "return_from": "2026-12-17",
+      "return_to": "2026-12-19",
+      "pairs": [
+        {
+          "outward_date": "2026-12-14",
+          "return_date": "2026-12-17",
+          "inward_departure": "2026-12-17T13:30:00+00:00",
+          "inward_price": {
+            "amount": 14,
+            "currency": "GBP"
+          }
+        },
+        {
+          "outward_date": "2026-12-15",
+          "return_date": "2026-12-17",
+          "inward_departure": "2026-12-17T12:30:00+00:00",
+          "inward_price": {
+            "amount": 14,
+            "currency": "GBP"
+          }
+        },
+        {
+          "outward_date": "2026-12-16",
+          "return_date": "2026-12-17",
+          "inward_departure": "2026-12-17T12:30:00+00:00",
+          "inward_price": {
+            "amount": 14,
+            "currency": "GBP"
+          }
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "fares_calendar_return"
+    }
+  }
+}

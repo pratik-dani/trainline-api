@@ -1,0 +1,59 @@
+{
+  "params": {},
+  "response": {
+    "success": true,
+    "data": {
+      "fare_count": 6,
+      "fares": [
+        {
+          "origin": {
+            "name": "London"
+          },
+          "destination": {
+            "name": "Paris"
+          },
+          "price_from": {
+            "amount": 44,
+            "currency": "GBP"
+          },
+          "duration_minutes": 140,
+          "is_reverse": true,
+          "path": "/train-times/london-to-paris"
+        },
+        {
+          "origin": {
+            "name": "Paris"
+          },
+          "destination": {
+            "name": "Amsterdam"
+          },
+          "price_from": {
+            "amount": 25.45,
+            "currency": "GBP"
+          },
+          "duration_minutes": 206,
+          "is_reverse": true,
+          "path": "/train-times/paris-to-amsterdam"
+        },
+        {
+          "origin": {
+            "name": "Barcelona"
+          },
+          "destination": {
+            "name": "Madrid"
+          },
+          "price_from": {
+            "amount": 16.68,
+            "currency": "GBP"
+          },
+          "duration_minutes": 182,
+          "is_reverse": true,
+          "path": "/train-times/barcelona-to-madrid"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "fares_best"
+    }
+  }
+}

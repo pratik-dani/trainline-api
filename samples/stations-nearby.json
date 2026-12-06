@@ -1,0 +1,85 @@
+{
+  "params": {
+    "station_id": "urn:trainline:generic:loc:EUS1444gb"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "station_id": "urn:trainline:generic:loc:EUS1444gb",
+      "window": "0600-1200",
+      "stations": [
+        {
+          "id": "urn:trainline:generic:loc:MAN2968gb",
+          "name": "Manchester Piccadilly",
+          "short_code": "MAN",
+          "type": "station",
+          "country_code": "GB",
+          "latitude": 53.4767,
+          "longitude": -2.229,
+          "timezone": "Europe/London",
+          "parent": {
+            "name": "Manchester",
+            "type": "stationGroup"
+          },
+          "attributes": [
+            "MainStation",
+            "BusStation",
+            "category:train"
+          ],
+          "carriers": [
+            "atoc",
+            "nationalexpress"
+          ],
+          "score": 0.32
+        },
+        {
+          "id": "urn:trainline:generic:loc:BHM1127gb",
+          "name": "Birmingham New Street",
+          "short_code": "BHM",
+          "type": "station",
+          "country_code": "GB",
+          "latitude": 52.4782,
+          "longitude": -1.8984,
+          "timezone": "Europe/London",
+          "parent": {
+            "name": "Birmingham",
+            "type": "stationGroup"
+          },
+          "subtitle": "City centre, Main",
+          "attributes": [
+            "MainStation",
+            "BusStation",
+            "category:train"
+          ],
+          "carriers": [
+            "atoc",
+            "nationalexpress"
+          ],
+          "score": 0.242
+        },
+        {
+          "id": "urn:trainline:generic:loc:MKC1378gb",
+          "name": "Milton Keynes Central",
+          "short_code": "MKC",
+          "type": "station",
+          "country_code": "GB",
+          "latitude": 52.0343,
+          "longitude": -0.7741,
+          "timezone": "Europe/London",
+          "attributes": [
+            "BusStation",
+            "category:train"
+          ],
+          "carriers": [
+            "atoc",
+            "nationalexpress"
+          ],
+          "score": 0.202
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "stations_nearby"
+    }
+  }
+}

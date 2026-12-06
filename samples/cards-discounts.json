@@ -1,0 +1,61 @@
+{
+  "params": {},
+  "response": {
+    "success": true,
+    "data": {
+      "card_count": 222,
+      "cards": [
+        {
+          "code": "urn:trainline:atoc:card:TSU",
+          "name": "16-17 Saver",
+          "description": "16-17 Saver",
+          "short_name": "16-17 Saver",
+          "group": "atoc",
+          "language": "en",
+          "carriers": [
+            "atoc"
+          ],
+          "requires_number": false,
+          "has_expiration_date": false,
+          "is_loyalty_card": false,
+          "business_only": false,
+          "colour": "#feeb19"
+        },
+        {
+          "code": "urn:trainline:atoc:card:YNG",
+          "name": "16-25 Railcard",
+          "description": "16-25 Railcard",
+          "short_name": "16-25",
+          "group": "atoc",
+          "language": "en",
+          "carriers": [
+            "atoc"
+          ],
+          "requires_number": false,
+          "has_expiration_date": false,
+          "is_loyalty_card": false,
+          "business_only": false,
+          "colour": "#ed5e00"
+        },
+        {
+          "code": "urn:trainline:atoc:card:W18",
+          "name": "18 Saver - Transport for Wales",
+          "description": "18 Saver - Transport for Wales",
+          "short_name": "",
+          "language": "en",
+          "carriers": [
+            "atoc"
+          ],
+          "requires_number": false,
+          "has_expiration_date": false,
+          "is_loyalty_card": false,
+          "business_only": false,
+          "colour": "#3D596A"
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "cards_discounts"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "params": {
+    "origin": "urn:trainline:generic:loc:EUS1444gb",
+    "destination": "urn:trainline:generic:loc:MAN2968gb",
+    "date_from": "2026-12-12",
+    "date_to": "2026-12-19"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "origin": "urn:trainline:generic:loc:EUS1444gb",
+      "destination": "urn:trainline:generic:loc:MAN2968gb",
+      "date_from": "2026-12-12",
+      "date_to": "2026-12-19",
+      "currency": "GBP",
+      "days": [
+        {
+          "date": "2026-12-12",
+          "cheapest_price": {
+            "amount": 24.5,
+            "currency": "GBP"
+          },
+          "departures": [
+            "2026-12-12T06:43:00Z",
+            "2026-12-12T07:46:00Z",
+            "2026-12-12T08:46:00Z"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "cheapest_price": {
+            "amount": 22.4,
+            "currency": "GBP"
+          },
+          "departures": [
+            "2026-12-13T09:56:00Z"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "cheapest_price": {
+            "amount": 14,
+            "currency": "GBP"
+          },
+          "departures": [
+            "2026-12-14T06:43:00Z",
+            "2026-12-14T07:45:00Z"
+          ]
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "fares_calendar_times"
+    }
+  }
+}

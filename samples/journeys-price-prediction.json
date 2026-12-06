@@ -1,0 +1,16 @@
+{
+  "params": {
+    "search_id": "1ab6ab81-b316-4f2e-ba21-df3055a8e3cc",
+    "journey_id": "785924f2-9819-4468-9ca7-eee4855546bd"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "search_id": "1ab6ab81-b316-4f2e-ba21-df3055a8e3cc",
+      "journey_id": "785924f2-9819-4468-9ca7-eee4855546bd"
+    },
+    "meta": {
+      "endpoint_family": "journeys_price_prediction"
+    }
+  }
+}

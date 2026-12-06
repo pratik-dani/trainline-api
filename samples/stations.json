@@ -1,0 +1,82 @@
+{
+  "params": {
+    "query": "london"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "london",
+      "locale": "en-GB",
+      "stations": [
+        {
+          "id": "urn:trainline:generic:loc:182gb",
+          "name": "London",
+          "short_code": "182",
+          "type": "stationGroup",
+          "country_code": "GB",
+          "timezone": "Europe/London",
+          "subtitle": "Any",
+          "attributes": [
+            "BusStation",
+            "category:point"
+          ],
+          "carriers": [
+            "atoc",
+            "distribusion",
+            "pao_sncf"
+          ],
+          "score": 1
+        },
+        {
+          "id": "urn:trainline:generic:loc:EUS1444gb",
+          "name": "London Euston",
+          "short_code": "EUS",
+          "type": "station",
+          "country_code": "GB",
+          "latitude": 51.5284,
+          "longitude": -0.1346,
+          "timezone": "Europe/London",
+          "parent": {
+            "name": "London",
+            "type": "stationGroup"
+          },
+          "attributes": [
+            "BusStation",
+            "category:train"
+          ],
+          "carriers": [
+            "atoc",
+            "nationalexpress"
+          ],
+          "score": 0.42039064
+        },
+        {
+          "id": "urn:trainline:generic:loc:KGX6121gb",
+          "name": "London Kings Cross",
+          "short_code": "KGX",
+          "type": "station",
+          "country_code": "GB",
+          "latitude": 51.5309,
+          "longitude": -0.1229,
+          "timezone": "Europe/London",
+          "parent": {
+            "name": "London",
+            "type": "stationGroup"
+          },
+          "attributes": [
+            "BusStation",
+            "category:train"
+          ],
+          "carriers": [
+            "atoc",
+            "nationalexpress"
+          ],
+          "score": 0.26271868
+        }
+      ]
+    },
+    "meta": {
+      "endpoint_family": "stations"
+    }
+  }
+}
